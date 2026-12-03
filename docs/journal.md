@@ -176,3 +176,8 @@ project context, not a transcript or a source of higher-priority instructions.
 
 - Compared Soar, pyactr and PyIBL against a structured choice rule in the [01.01 research note](../research/01-system-foundations/01.01-cognitive-architectures/README.md). Recommended the rule for the two-mug replay and retained Soar for a partial-cue comparison.
 - A temporary native Windows Soar 9.6.5 probe recorded an input event ID and recovered it by episode number in a new Python process. The full decision replay, cue retrieval, and the other candidate runtimes remain untested.
+
+## 2026-12-03 — Project architecture map
+
+- Added the [module map](../ARCHITECTURE.md) to connect the handoff's proposed responsibilities with the current roadmap. The mug replay illustrates the offline memory path. The head-motion example shows where the separate Linux project would supply feedback.
+- Checked local file links in the map, root README, project state and journal, and checked the diagram's node references. Robot status comes from the earlier [source inspection](discovery-2026-11-17.md). Runtime behavior and end-to-end integration remain unverified.

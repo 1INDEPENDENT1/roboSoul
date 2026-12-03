@@ -10,6 +10,7 @@ changes. This describes the vision recorded in the handoff, not implemented code
 
 ## Start here
 
+- [Project architecture map](ARCHITECTURE.md) — modules, their connections, and two example interactions.
 - [Robo Soul research catalog](research/README.md) — research questions across seven areas, a technology registry, and links to project findings.
 - [Roadmap and first demo](ROADMAP.md): proposed milestones, demo structure, and completion checks.
 - [Current project state](PROJECT_STATE.md): observed facts, uncertainties, and next steps.

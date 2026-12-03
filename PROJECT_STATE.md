@@ -1,6 +1,6 @@
 # Robo Soul — Project State
 
-Updated: 2026-12-01 (Europe/Moscow)
+Updated: 2026-12-03 (Europe/Moscow)
 
 ## Direction
 
@@ -104,6 +104,7 @@ implemented and verified. It does not block an offline core experiment.
 
 ## Context
 
+- [Project architecture map](ARCHITECTURE.md) — proposed module responsibilities, data flow and the robot API boundary.
 - [Research catalog](research/README.md) — the owner's seven research areas and
   37 enumerated subgroups, with a [technology registry](research/TECHNOLOGY_REGISTRY.md)
   linking prior findings. The suggested survey starts with system foundations.
