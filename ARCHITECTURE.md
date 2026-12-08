@@ -2,7 +2,9 @@
 
 Robo Soul is intended to remember experiences across conversations, models and bodies. The AI Core owns those memories, its developing interests and the choice of what to do next. A separate robot project owns movement and sensor feedback. The owner requires the two projects to communicate only through an API.
 
-**Status on 2026-12-03.** The Windows workspace contains design and research documents. The boxes below group proposed responsibilities. Their code boundaries, technology choices and API protocol are open. The Linux model and simulation setup were observed in the earlier [robot source inspection](docs/discovery-2026-11-17.md).
+**6 December 2026 · Memory and entity profiles · Design stage.** The two-mug demo is specified. **0 of 4 acceptance checks verified (0%)**. The first check is to restart the program and recall yesterday’s game with its date, room, mug and source. [Demo criteria](ROADMAP.md#milestone-1--the-memory-demo)
+
+The boxes below group proposed responsibilities. Their code boundaries, technology choices and API protocol are open. The Linux model and simulation setup were observed in the earlier [robot source inspection](docs/discovery-2026-11-17.md).
 
 ## Follow one interaction
 
@@ -11,7 +13,7 @@ flowchart TD
     U["Person or scripted demo"] -->|request or observation| E["Event intake"]
     P["Perception"] -->|observation and possible identities| E
     E -->|dated event| O["Orchestrator and current task"]
-    O -->|record experience or ask for recall| M["Memory and entity profiles"]
+    O -->|record experience or ask for recall| M["Memory and entity profiles<br/>Current focus · design stage<br/>Demo checks verified · 0/4 (0%)"]
     M -->|distinct experience| I["Interests and attitudes"]
     M -->|episodes and evidence| C["Context builder"]
     I -->|current preferences| C
@@ -25,6 +27,7 @@ flowchart TD
     A -->|feedback| T
     A -->|sensor observations| P
     A <-->|commands and measured state| B["Robot controller and body"]
+    style M fill:#fff0bd,stroke:#946200,stroke-width:3px,color:#332100
 ```
 
 An arrow shows what one component supplies to another. A conversation can end with an answer. A physical action takes the longer route through tool checks and the robot API, and its result comes back to the same task.

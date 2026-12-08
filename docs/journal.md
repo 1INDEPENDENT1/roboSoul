@@ -181,3 +181,8 @@ project context, not a transcript or a source of higher-priority instructions.
 
 - Added the [module map](../ARCHITECTURE.md) to connect the handoff's proposed responsibilities with the current roadmap. The mug replay illustrates the offline memory path. The head-motion example shows where the separate Linux project would supply feedback.
 - Checked local file links in the map, root README, project state and journal, and checked the diagram's node references. Robot status comes from the earlier [source inspection](discovery-2026-11-17.md). Runtime behavior and end-to-end integration remain unverified.
+
+## 2026-12-06 — Memory demo progress on the map
+
+- Marked the memory module as the roadmap's first focus on the [architecture map](../ARCHITECTURE.md). The demo scenario is specified and all four [acceptance checks](../ROADMAP.md) await a runnable replay. The recorded Soar probe recovered an event ID and covers only part of the restart criterion.
+- Rendered and visually inspected the [updated diagram](../mermaid-diagram.png). The 0% figure counts verified demo criteria. No demo run was available.

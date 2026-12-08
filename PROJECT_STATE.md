@@ -1,6 +1,6 @@
 # Robo Soul — Project State
 
-Updated: 2026-12-03 (Europe/Moscow)
+Updated: 2026-12-06 (Europe/Moscow)
 
 ## Direction
 
@@ -57,7 +57,8 @@ passing checks in robot documentation are not fresh results from this session.
 ## Proposed next step — not an accepted implementation plan
 
 Start with the [roadmap and demo structure](ROADMAP.md) for the visible
-milestone sequence and the first demo's completion criteria.
+milestone sequence and the first demo's completion criteria. The offline memory
+demo is at the design stage, with 0 of its 4 acceptance checks verified.
 
 The [research guide](research/00-research-management/README.md) proposes how
 to investigate one scenario on GitHub and share findings across topics.
